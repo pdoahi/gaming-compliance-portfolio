@@ -13,23 +13,27 @@ judgment to know which tool fits which job. All data is synthetic.
 
 ## Relevance to player protection & program governance
 
-Although the domain is AML compliance, the core of this work is the toolkit a
-player-protection or program-governance function relies on:
+How this work transfers to program and player-protection roles
 
-- **Data stewardship** — a documented data model, role-based access control,
-  and a data-quality / reconciliation framework (21/21 checks passed) that
-  protect reporting integrity.
-- **KPI & performance-measurement frameworks** — indicators for risk, case
-  SLAs, analyst workload, and market performance, delivered through Power BI.
-- **Evaluation & honest measurement** — rule performance assessed against
-  labelled outcomes (99% recall, 87% precision), with limitations and
-  caveats stated plainly rather than overstated.
-- **Insight for decision-makers** — findings translated into reports and
-  recommendations written for senior leadership.
+The domain here is AML compliance, but the core of the work is a toolkit that
+program-governance and player-protection teams also rely on:
+
+• Data governance & quality — a documented data model, role-based access
+control, data masking, and a reconciliation / data-quality framework
+(21/21 checks passed in a live Snowflake run).
+• KPI & performance measurement — reporting views for risk, case SLAs,
+analyst workload, and market performance, with a Power BI semantic model,
+measures, and dashboard designs (the .pbix itself is not built).
+• Honest evaluation — rule performance measured against labelled synthetic
+outcomes (99% recall, 87% precision), with the limitation stated plainly:
+the test patterns were built to match the rules, so real-world results
+would be lower.
+• Insight for decision-makers — findings written up in a final report
+with recommendations.
 
 The same approach (define outcomes, govern the data, measure performance,
-report clearly) applies directly to responsible gambling programs and
-funded player-support initiatives.
+report clearly) is transferable to evaluating responsible gambling and
+player-support programs.
 
 ---
 
