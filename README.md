@@ -8,6 +8,35 @@ a governed **Snowflake** cloud data warehouse.
 Together they trace the path from **analysis to platform engineering** on one domain — and the
 judgment to know which tool fits which job. All data is synthetic.
 
+
+---
+
+## Relevance to player protection & program governance
+
+Although the domain is AML compliance, the core of this work is the toolkit a
+player-protection or program-governance function relies on:
+
+- **Data stewardship** — a documented data model, role-based access control,
+  and a data-quality / reconciliation framework (21/21 checks passed) that
+  protect reporting integrity.
+- **KPI & performance-measurement frameworks** — indicators for risk, case
+  SLAs, analyst workload, and market performance, delivered through Power BI.
+- **Evaluation & honest measurement** — rule performance assessed against
+  labelled outcomes (99% recall, 87% precision), with limitations and
+  caveats stated plainly rather than overstated.
+- **Insight for decision-makers** — findings translated into reports and
+  recommendations written for senior leadership.
+
+The same approach (define outcomes, govern the data, measure performance,
+report clearly) applies directly to responsible gambling programs and
+funded player-support initiatives.
+
+---
+
+## The two builds
+...
+
+
 ---
 
 ## The two builds
