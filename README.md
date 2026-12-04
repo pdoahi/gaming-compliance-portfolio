@@ -13,7 +13,7 @@ judgment to know which tool fits which job. All data is synthetic.
 
 ## Relevance to player protection & program governance
 
-How this work transfers to program and player-protection roles
+How this work transfers to program and player-protection roles?
 
 The domain here is AML compliance, but the core of the work is a toolkit that
 program-governance and player-protection teams also rely on:
@@ -21,13 +21,16 @@ program-governance and player-protection teams also rely on:
 • Data governance & quality — a documented data model, role-based access
 control, data masking, and a reconciliation / data-quality framework
 (21/21 checks passed in a live Snowflake run).
+
 • KPI & performance measurement — reporting views for risk, case SLAs,
 analyst workload, and market performance, with a Power BI semantic model,
 measures, and dashboard designs (the .pbix itself is not built).
+
 • Honest evaluation — rule performance measured against labelled synthetic
 outcomes (99% recall, 87% precision), with the limitation stated plainly:
 the test patterns were built to match the rules, so real-world results
 would be lower.
+
 • Insight for decision-makers — findings written up in a final report
 with recommendations.
 
